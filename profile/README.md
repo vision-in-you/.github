@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.png" alt="비전인유: 당신 안에 있는 비전을 꺼내 줄게요" width="100%">
+  <img src="assets/banner.png" alt="visioninyou 비전인유: 하고 싶었던 일, 이제 해 봐요" width="100%">
 </p>
 
-비전인유는 사람들을 편하게 해 주는 앱을 만들어요.
-메모를 정리하고, 할 일을 기억하고, 기다리는 일을 대신 지켜보는 것처럼 번거로운 일을 덜어 주면, 그 자리에 정말 하고 싶은 일이 보이기 시작해요.
-당신 안에 있는 비전을 꺼내 주는 것, 그게 우리가 앱을 만드는 이유예요.
+비전인유는 귀찮은 일을 덜어 주는 앱을 만들어요.
+메모를 정리하고, 할 일을 챙기고, 오래 걸리는 일을 대신 지켜봐요. 그렇게 생긴 시간에는 하고 싶었던 일을 했으면 해요.
+회사 이름 vision in you는 "당신 안의 비전"이라는 뜻이에요. 그걸 꺼내는 건 당신이고, 저희는 옆에서 일을 덜어 드릴게요.
 
 ## 만드는 앱
 
@@ -42,4 +42,4 @@
 
 ---
 
-<sub><b>Vision In You</b> makes small apps that take tedious work off your hands, so the vision inside you has room to come out. We build <a href="https://diarybox.kr">Diary Box</a>, a notes app that sorts what you write into topic boxes, and Session Village, a free, open-source Mac app that shows your Claude Code and Codex sessions as little dessert friends above the Dock.</sub>
+<sub><b>visioninyou</b> makes small apps that take tedious work off your hands, so you get time back for the things you have wanted to do. We build <a href="https://diarybox.kr">Diary Box</a>, a notes app that sorts what you write into topic boxes, and Session Village, a free, open-source Mac app that shows your Claude Code and Codex sessions as little dessert friends above the Dock.</sub>
