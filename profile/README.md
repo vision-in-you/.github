@@ -2,8 +2,8 @@
   <img src="assets/banner.png" alt="비전인유: 당신 안에 있는 비전" width="100%">
 </p>
 
-비전인유는 사람을 편하게 하는 앱을 만들어요.
-메모를 정리하고, 할 일을 챙기고, 오래 걸리는 일을 대신 지켜봐요.
+목표를 성취할 수 있도록 사람들을 돕고 싶어요.
+그래서 사람을 편하게 하는 앱을 만들어요. 메모를 정리하고, 할 일을 챙기고, 오래 걸리는 일을 대신 지켜봐요.
 회사 이름 vision in you는 "당신 안에 있는 비전"이라는 뜻이에요.
 
 ## 만드는 앱
@@ -42,4 +42,4 @@
 
 ---
 
-<sub><b>Vision In You</b> (비전인유) makes apps that make people's days easier. We build <a href="https://diarybox.kr">Diary Box</a>, a notes app that sorts what you write into topic boxes, and Session Village, a free, open-source Mac app that shows your Claude Code and Codex sessions as little dessert friends above the Dock.</sub>
+<sub><b>Vision In You</b> (비전인유) wants to help people reach their goals. We make apps that take everyday work off their hands. We build <a href="https://diarybox.kr">Diary Box</a>, a notes app that sorts what you write into topic boxes, and Session Village, a free, open-source Mac app that shows your Claude Code and Codex sessions as little dessert friends above the Dock.</sub>
